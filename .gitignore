@@ -1,0 +1,5 @@
+/train
+/tokenizer
+*tokens.npy
+*trained_transformer.pth
+*pytorch_train.ipynb
